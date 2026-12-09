@@ -6,24 +6,6 @@ METHOD:PUBLISH
 X-WR-CALNAME:Nipun Saini Calendar (Canvas)
 X-WR-CALDESC:Calendar events for the user\, Nipun Saini
 BEGIN:VEVENT
-DTSTAMP:20260821T173200Z
-UID:event-assignment-5580114
-DTSTART;VALUE=DATE;VALUE=DATE:20261108
-CLASS:PUBLIC
-SEQUENCE:0
-SUMMARY:Journal 10 [ENGR 1181.01 AU2026 (4735)]
-URL;VALUE=URI:https://osu.instructure.com/calendar?include_contexts=course_217061&month=11&year=2026#assignment_5580114
-END:VEVENT
-BEGIN:VEVENT
-DTSTAMP:20261117T225800Z
-UID:event-assignment-5564277
-DTSTART;VALUE=DATE;VALUE=DATE:20261108
-CLASS:PUBLIC
-SEQUENCE:0
-SUMMARY:Quiz   5 [STAT 3470.01 AU2026 (25814)]
-URL;VALUE=URI:https://osu.instructure.com/calendar?include_contexts=course_215784&month=11&year=2026#assignment_5564277
-END:VEVENT
-BEGIN:VEVENT
 DTSTAMP:20260814T183400Z
 UID:event-assignment-5554661
 DTSTART:20261110T120000Z
@@ -345,15 +327,6 @@ SUMMARY:Final Reflections Quiz - Due Dec 9 at 5:45pm (submit before 5:45pm) [ART
 URL;VALUE=URI:https://osu.instructure.com/calendar?include_contexts=course_212080&month=12&year=2026#assignment_5755774
 END:VEVENT
 BEGIN:VEVENT
-DTSTAMP:20261202T205200Z
-UID:event-assignment-5669192
-DTSTART;VALUE=DATE;VALUE=DATE:20261209
-CLASS:PUBLIC
-SEQUENCE:0
-SUMMARY:Homework 7 [STAT 3470.01 AU2026 (25814)]
-URL;VALUE=URI:https://osu.instructure.com/calendar?include_contexts=course_215784&month=12&year=2026#assignment_5669192
-END:VEVENT
-BEGIN:VEVENT
 DTSTAMP:20261202T205300Z
 UID:event-assignment-5564278
 DTSTART;VALUE=DATE;VALUE=DATE:20261209
@@ -415,6 +388,15 @@ CLASS:PUBLIC
 SEQUENCE:0
 SUMMARY:Team Evaluation 3 [ENGR 1181.01 AU2026 (4735)]
 URL;VALUE=URI:https://osu.instructure.com/calendar?include_contexts=course_217061&month=12&year=2026#assignment_5580356
+END:VEVENT
+BEGIN:VEVENT
+DTSTAMP:20261209T040900Z
+UID:event-assignment-5669192
+DTSTART;VALUE=DATE;VALUE=DATE:20261212
+CLASS:PUBLIC
+SEQUENCE:0
+SUMMARY:Homework 7 [STAT 3470.01 AU2026 (25814)]
+URL;VALUE=URI:https://osu.instructure.com/calendar?include_contexts=course_215784&month=12&year=2026#assignment_5669192
 END:VEVENT
 BEGIN:VEVENT
 DTSTAMP:20261208T105800Z
